@@ -12,34 +12,34 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Radia =====
-[1]Radia       |17:27:44 | 09-12-2026| login OK @vradiaa | score=4420 rank=1115
-[1]Radia       |17:27:44 | 09-12-2026| serverTime=2026-12-09T17:27:44.000Z local=2026-12-09T17:27:44.650Z
+[1]Radia       |19:00:16 | 10-12-2026| login OK @vradiaa | score=4440 rank=1098
+[1]Radia       |19:00:16 | 10-12-2026| serverTime=2026-12-10T19:00:16.000Z local=2026-12-10T19:00:16.590Z
 --> [1]Radia menjalankan: Claim Daily
-[1]Radia       |17:27:45 | 09-12-2026| daily: OK +10 poin score=4430
+[1]Radia       |19:00:18 | 10-12-2026| daily: OK +10 poin score=4450
 --> [1]Radia menjalankan: Auto All Tasks (1 pending)
-[1]Radia       |17:27:46 | 09-12-2026| [1/1] 8e9b6965 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"8e9b6965-af6f-4454-85aa-00cd79884016","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213050098570568 | proof=https://x.com/vradiaa/status/2130715527367275884
-[1]Radia       |17:27:46 | 09-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Radia       |17:27:47 | 09-12-2026| [1/1] 8e9b6965 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"8e9b6965-af6f-4454-85aa-00cd79884016","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2130500985705681 | proof=https://x.com/vradiaa/status/2130715460631962029
+[1]Radia       |19:00:19 | 10-12-2026| [1/1] b3362d10 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b3362d10-7cb3-41e0-84ba-a6e6d016e266","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213086587465987 | proof=https://x.com/vradiaa/status/2131101275730462407
+[1]Radia       |19:00:19 | 10-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Radia       |19:00:21 | 10-12-2026| [1/1] b3362d10 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"b3362d10-7cb3-41e0-84ba-a6e6d016e266","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2130865874659876 | proof=https://x.com/vradiaa/status/2131101127016270529
 --> [1]Radia menjalankan: Watch Anime
-[1]Radia       |17:27:48 | 09-12-2026| watch: semua video sudah completed
+[1]Radia       |19:00:21 | 10-12-2026| watch: semua video sudah completed
 --> [1]Radia menjalankan: Read Article
-[1]Radia       |17:27:49 | 09-12-2026| news: 38/38 artikel selesai dibaca
-[1]Radia       |17:27:49 | 09-12-2026| mint eligibility: {"userId":"1886538136668581888","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@vradiaa","status":"submitted","revision":"9ae9a308-2cb6-4cc3-979c-310876ee4abe",
-[1]Radia       |17:27:49 | 09-12-2026| news: semua artikel sudah dibaca
+[1]Radia       |19:00:23 | 10-12-2026| news: 38/38 artikel selesai dibaca
+[1]Radia       |19:00:23 | 10-12-2026| mint eligibility: {"userId":"1886538136668581888","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@vradiaa","status":"submitted","revision":"9ae9a308-2cb6-4cc3-979c-310876ee4abe",
+[1]Radia       |19:00:23 | 10-12-2026| news: semua artikel sudah dibaca
 --> [1]Radia menjalankan: Quiz Anime
 --> [1]Radia menjalankan: Music Missions (realtime, bisa lama!)
-[1]Radia       |17:27:51 | 09-12-2026| music: kedua misi sudah tercapai, stop
-[1]Radia       |17:27:51 | 09-12-2026| mission music-listens-10: sudah diklaim
-[1]Radia       |17:27:51 | 09-12-2026| mission music-minutes-30: sudah diklaim
-[1]Radia       |17:27:51 | 09-12-2026| mission anime-completed-3: sudah diklaim
+[1]Radia       |19:00:25 | 10-12-2026| music: kedua misi sudah tercapai, stop
+[1]Radia       |19:00:26 | 10-12-2026| mission music-listens-10: sudah diklaim
+[1]Radia       |19:00:26 | 10-12-2026| mission music-minutes-30: sudah diklaim
+[1]Radia       |19:00:26 | 10-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Radia menjalankan: Claim Missions
-[1]Radia       |17:27:51 | 09-12-2026| mission music-listens-10: sudah diklaim
-[1]Radia       |17:27:51 | 09-12-2026| mission music-minutes-30: sudah diklaim
-[1]Radia       |17:27:51 | 09-12-2026| mission anime-completed-3: sudah diklaim
+[1]Radia       |19:00:26 | 10-12-2026| mission music-listens-10: sudah diklaim
+[1]Radia       |19:00:26 | 10-12-2026| mission music-minutes-30: sudah diklaim
+[1]Radia       |19:00:26 | 10-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Radia menjalankan: Check Eligibility
 
 --- eligibility [1]Radia ---
-  @vradiaa | score=4420 rank=1115
+  @vradiaa | score=4440 rank=1098
   tasks    [#################---] 5/6
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
@@ -51,17 +51,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Radia menjalankan: Read Manga
-[1]Radia       |17:27:54 | 09-12-2026| manga: 0/13 chapter belum completed
+[1]Radia       |19:00:29 | 10-12-2026| manga: 0/13 chapter belum completed
 --> [1]Radia menjalankan: Get Gift
-[1]Radia       |17:27:55 | 09-12-2026| gift: 3/12 belum diterima
-[1]Radia       |17:27:56 | 09-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Radia       |17:27:58 | 09-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Radia       |17:28:00 | 09-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Radia       |19:00:31 | 10-12-2026| gift: 3/12 belum diterima
+[1]Radia       |19:00:32 | 10-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Radia       |19:00:35 | 10-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Radia       |19:00:37 | 10-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Radia menjalankan: Setup Profile
-[1]Radia       |17:28:03 | 09-12-2026| profile: bio="https://x.com/vradiaa" fav=yuki rewardAt=1791712431
-[1]Radia       |17:28:03 | 09-12-2026| profile: bonus sudah diklaim, skip
+[1]Radia       |19:00:40 | 10-12-2026| profile: bio="https://x.com/vradiaa" fav=yuki rewardAt=1791712431
+[1]Radia       |19:00:40 | 10-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Radia menjalankan: Bind Wallet
-[1]Radia       |17:28:03 | 09-12-2026| wallet: sudah terikat 7uYT9hYU7J... (solana)
+[1]Radia       |19:00:41 | 10-12-2026| wallet: sudah terikat 7uYT9hYU7J... (solana)
 
 == RINGKASAN ==
 - Radia: daily=claimed | tasks OK 2/2 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
